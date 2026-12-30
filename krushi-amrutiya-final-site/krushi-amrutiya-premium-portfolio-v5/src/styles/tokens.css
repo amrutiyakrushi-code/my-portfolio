@@ -1,0 +1,57 @@
+/* ─────────────────────────────────────────────────────────────
+   DESIGN SYSTEM TOKENS — OBSIDIAN & CHAMPAGNE GOLD
+   Minimal, high-contrast, Awwwards-inspired editorial palette
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #08080a;
+  --bg-surface: #0e0e12;
+  --bg-elevated: #141419;
+  --bg-glass: rgba(16, 16, 21, 0.72);
+  --bg-glass-hover: rgba(22, 22, 28, 0.84);
+
+  /* Ink & Hierarchy */
+  --ink-primary: #f5f3ee;
+  --ink-secondary: #b6b2a9;
+  --ink-muted: #7c7870;
+  --ink-subtle: #524f49;
+
+  /* Accent (restrained Champagne Gold + subtle Silver/Emerald status) */
+  --accent-gold: #d4b47a;
+  --accent-gold-soft: #e8d4a8;
+  --accent-gold-dim: rgba(212, 180, 122, 0.14);
+  --accent-gold-border: rgba(212, 180, 122, 0.32);
+  --accent-silver: #d4d6dc;
+  --accent-emerald: #34d399;
+  --accent-rose: #f87171;
+  --accent-amber: #fbbf24;
+
+  /* Architectural Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-specular: rgba(255, 255, 255, 0.12);
+
+  /* Typography */
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --container-max: 1220px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.75rem, 9vw, 8.5rem);
+  --nav-height: 76px;
+
+  /* Elevation & Transitions */
+  --shadow-card: 0 24px 60px -20px rgba(0, 0, 0, 0.65);
+  --shadow-gold: 0 18px 50px -18px rgba(212, 180, 122, 0.25);
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}

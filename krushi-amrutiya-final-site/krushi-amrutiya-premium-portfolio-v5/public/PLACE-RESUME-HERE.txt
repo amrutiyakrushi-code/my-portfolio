@@ -1,0 +1,8 @@
+Add your real PDF resume file into this folder and name it:
+
+  resume.pdf
+
+Once placed at `public/resume.pdf`, both the "Open Resume" and "Download Resume"
+buttons inside the portfolio's Resume modal will automatically serve your actual PDF.
+
+No fake resume is bundled with this project.
